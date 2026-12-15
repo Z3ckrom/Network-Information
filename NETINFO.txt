@@ -1,0 +1,7 @@
+"""Backward-compatible launcher for users of the original NETINFO.txt file."""
+
+from netinfo.cli import main
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

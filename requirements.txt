@@ -1,0 +1,2 @@
+requests>=2.31
+scapy>=2.5
