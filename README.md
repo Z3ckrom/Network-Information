@@ -78,7 +78,6 @@ LLDP packet traversal, compatibility output, and every launcher.
 ## Project layout
 
 ```text
-NETINFO-refactored/
 ├── NETINFO.py                 # Recommended compatibility launcher
 ├── NETINFO.txt                # Preserves `python NETINFO.txt`
 ├── netinfo/
